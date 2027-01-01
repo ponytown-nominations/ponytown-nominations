@@ -28,7 +28,7 @@ ________________________________________________________________________________
    
 💠 **[SONNELLINOENTHUSIAST](https://github.com/SONNELLINOENTHUSIAST)** — as Pony Town's *MAFIOSO*
 
-💠 **[@paledove](https://github.com/paledove)** — as Pony Town's *ITRAPPED*
+💠 **[@votre-debiteur](https://github.com/votre-debiteur)** — as Pony Town's *ITRAPPED*
 
 💠 **[@killwaree](https://github.com/killwaree)** — as Pony Town's *DOCTOR STRANGE*
 
