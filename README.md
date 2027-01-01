@@ -237,3 +237,6 @@ ________________________________________________________________________________
 💠 **[@FeelThatDread](https://github.com/FeelThatDread)** — as Pony Town's *LORD X*
 
 💠 **[@Mayumixx](https://github.com/Mayumixx)** — as Pony Town's *TIFA LOCKHART*
+
+💠 **[@sweetprecision](https://github.com/sweetprecision) And [@ChanceInMyBed](https://github.com)** as Pony Town's *RED SNIPER AND JEREMY / SCOUT*
+
