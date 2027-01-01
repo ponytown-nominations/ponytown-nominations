@@ -7,11 +7,11 @@
 <br>
 <br>
 <p align="center">
-  updates PAUSED.
+  updates SEMI PAUSED.
 <br>
-I'm very 50/50 this may make it harder to even get back on this. might not update due to a lot of interest loss. this is very small to change now.
+  i will actually update sometimes if I have motivation! currently putting people on right now.. strawpage removed as I don't wish to update it now.
 <br>
-  still gonna change users and characters.
+  still gonna change users and characters when needed.
 <br>
 </details>
  <div align="center">
@@ -20,9 +20,7 @@ I'm very 50/50 this may make it harder to even get back on this. might not updat
    <br>
    <p align="center"> Will reply on ata if a character is already taken or if you want to change characters or if i forgot to add you.
 <br>
-Go check the strawpage to see if a character you wanna nominate someone or yourself as is taken!
-<br>
-If not added you may have made it hard to figure out what the character/characters are or I recognized you as problematic or you had information on you being someone problematic. I don't do two people on one character.
+If not added you may have made it hard to figure out what the character/characters are or I recognized you as problematic or you had information on you being someone problematic. I don't do two people on one character. I only do double githubs in the same line.
  </details>
 ____________________________________________________________________________________
 <br>
