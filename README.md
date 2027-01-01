@@ -236,7 +236,7 @@ ________________________________________________________________________________
 
 💠 **[@Mayumixx](https://github.com/Mayumixx)** — as Pony Town's *TIFA LOCKHART*
 
-💠 **[@sweetprecision](https://github.com/sweetprecision) And [@ChanceInMyBed](https://github.com/ChanceInMyBed)** as Pony Town's *RED SNIPER AND JEREMY / SCOUT*
+💠 **[@sweetprecision](https://github.com/sweetprecision) And [@ChanceInMyBed](https://github.com/ChanceInMyBed)** — as Pony Town's *RED SNIPER AND JEREMY / SCOUT*
 
 💠 **[camrynrapidd](https://github.com/camrynrapidd)** — as Pony Town's *CAMRYN RAPID*
 
