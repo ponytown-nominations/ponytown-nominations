@@ -241,3 +241,5 @@ ________________________________________________________________________________
 💠 **[camrynrapidd](https://github.com/camrynrapidd)** — as Pony Town's *CAMRYN RAPID*
 
 💠 **[DaggerPiercedHeart](https://github.com/DaggerPiercedHeart)** — as Pony Town's *REWRITE SONIC*
+
+💠 **[sharpestvictory](https://github.com/sharpestvictory)** — as Pony Town's *LUCINDA*
