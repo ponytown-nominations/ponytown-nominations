@@ -238,3 +238,6 @@ ________________________________________________________________________________
 
 💠 **[@sweetprecision](https://github.com/sweetprecision) And [@ChanceInMyBed](https://github.com)** as Pony Town's *RED SNIPER AND JEREMY / SCOUT*
 
+💠 **[camrynrapidd](https://github.com/camrynrapidd)** — as Pony Town's *CAMRYN RAPID*
+
+💠 **[DaggerPiercedHeart](https://github.com/DaggerPiercedHeart)** — as Pony Town's *REWRITE SONIC*
